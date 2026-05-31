@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Construction Calculator — Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #0A0A0A;
+  color: #FAFAFA;
+  font-family: 'JetBrains Mono', monospace;
+  line-height: 1.7;
+  font-size: 15px;
+  padding: 0 24px 120px;
+}
+
+/* Top hazard stripe */
+.hazard-top {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 8px;
+  background: repeating-linear-gradient(
+    -45deg,
+    #FFB800 0px, #FFB800 14px,
+    #0A0A0A 14px, #0A0A0A 28px
+  );
+  z-index: 10;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding-top: 70px;
+}
+
+header {
+  margin-bottom: 60px;
+  padding-bottom: 36px;
+  border-bottom: 2px solid #FFB800;
+}
+
+.masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 36px;
+}
+
+.brand-name {
+  font-family: 'Anton', sans-serif;
+  font-size: 30px;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: #FAFAFA;
+}
+
+.brand-sub {
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #FFB800;
+  margin-top: 4px;
+}
+
+h1 {
+  font-family: 'Anton', sans-serif;
+  font-weight: 400;
+  font-size: 56px;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  line-height: 0.95;
+}
+h1 .amber { color: #FFB800; }
+
+.last-updated {
+  font-size: 11px;
+  color: #6B6B6B;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-family: 'Anton', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  text-transform: uppercase;
+  margin: 56px 0 16px;
+  color: #FFB800;
+  letter-spacing: 0.01em;
+}
+h2:first-of-type { margin-top: 0; }
+
+p {
+  margin-bottom: 16px;
+  color: rgba(250, 250, 250, 0.8);
+}
+
+strong { color: #FAFAFA; font-weight: 700; }
+
+ul {
+  margin: 16px 0 16px 4px;
+  list-style: none;
+  color: rgba(250, 250, 250, 0.8);
+}
+li {
+  margin-bottom: 10px;
+  padding-left: 24px;
+  position: relative;
+}
+li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: #FFB800;
+}
+
+a {
+  color: #FFB800;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 184, 0, 0.4);
+}
+
+.callout {
+  background: #161616;
+  border-left: 4px solid #FFB800;
+  padding: 24px 28px;
+  margin: 28px 0;
+}
+.callout p { margin-bottom: 0; }
+.callout strong { color: #FFB800; }
+
+footer {
+  margin-top: 72px;
+  padding-top: 36px;
+  border-top: 1px solid #2A2A2A;
+  text-align: center;
+  font-size: 12px;
+  color: #6B6B6B;
+}
+footer p { margin-bottom: 6px; }
+footer .brand-mark {
+  font-family: 'Anton', sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: rgba(250, 250, 250, 0.6);
+}
+</style>
+</head>
+<body>
+
+<div class="hazard-top"></div>
+
+<div class="container">
+
+<header>
+  <div class="masthead">
+    <div>
+      <div class="brand-name">Construction Calculator</div>
+      <div class="brand-sub">Measure · Estimate · Build</div>
+    </div>
+  </div>
+  <h1>Privacy <span class="amber">Policy</span></h1>
+  <div class="last-updated">Last updated: 31 May 2026</div>
+</header>
+
+<div class="callout">
+  <p><strong>Construction Calculator collects no data.</strong> Every calculation runs on your device. The app requires no permissions, makes no network connections, and contains no account system, analytics, or advertising.</p>
+</div>
+
+<h2>Information We Collect</h2>
+<p>We collect <strong>no information whatsoever</strong>. Specifically:</p>
+<ul>
+  <li>We do not collect personal information (name, email, phone, address, device identifiers).</li>
+  <li>We do not collect the measurements or values you enter (dimensions, quantities, waste percentages). These stay only on your device, in memory, while you use the app.</li>
+  <li>We do not collect usage analytics, crash reports, or telemetry of any kind.</li>
+  <li>We do not use cookies, tracking pixels, or device fingerprinting.</li>
+  <li>We do not integrate third-party SDKs that collect data on our behalf.</li>
+  <li>We operate no servers connected to the app, so there is nowhere for your data to be stored.</li>
+</ul>
+
+<h2>How Your Inputs Are Handled</h2>
+<p>When you enter dimensions, tile sizes, waste percentages, or other values, they are used only to compute estimates on your device:</p>
+<ul>
+  <li>All calculations run entirely on your device's processor — nothing is transmitted anywhere.</li>
+  <li>Values are held in temporary device memory while the app is open.</li>
+  <li>Inputs are not saved between sessions in this version. When you close the app, the values are discarded.</li>
+  <li>Nothing is written to the cloud or any external database.</li>
+</ul>
+
+<h2>Permissions Requested</h2>
+<p>Construction Calculator requests <strong>no Android permissions</strong>. Not camera, not storage, not network, not location — nothing. The app cannot access any data on your device beyond the values you type in.</p>
+
+<h2>Network Connections</h2>
+<p>The app makes no network connections. It does not require an internet connection and does not send or receive any data over a network. It works identically in airplane mode — ideal for use on a job site with no signal.</p>
+
+<h2>Third-Party Services</h2>
+<p>Construction Calculator uses no third-party services, SDKs, or libraries that collect user data. No advertising networks, no analytics platforms, no crash-reporting services, no cloud providers.</p>
+
+<h2>About the Calculations</h2>
+<p>Construction Calculator provides estimates for material quantities (area, concrete volume, tiles, flooring, and bricks). All results are estimates intended to help you plan and order materials.</p>
+<p>Material coverage, bag yields, and brick counts vary by manufacturer, product, and site conditions. The app's default values are approximations. Always verify against your specific products and local practices, and add a safety margin. For structural or load-bearing work, consult a qualified engineer or builder.</p>
+
+<h2>Children's Privacy</h2>
+<p>Because the app collects no data at all, it complies with the Children's Online Privacy Protection Act (COPPA), the EU General Data Protection Regulation (GDPR), and Google Play's Families Policy. No special handling for any age group is required, since no data is collected from anyone.</p>
+
+<h2>Your Rights</h2>
+<p>Under GDPR (EU/EEA), CCPA (California), and similar laws, you have rights to access, correct, delete, or export your personal data. Because Construction Calculator collects and stores no personal data, there is nothing to access, correct, delete, or export. The right is honored by default through our zero-collection design.</p>
+
+<h2>Changes to This Policy</h2>
+<p>If the app's data practices ever change, this policy will be updated and the "Last updated" date will reflect it. Material changes would be noted in the app's release notes on Google Play. The current version is always available at the URL where you are reading this.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or the app? Contact:</p>
+<p><strong>Email:</strong> <a href="mailto:alexander.chelpanov@proton.me">alexander.chelpanov@proton.me</a></p>
+
+<footer>
+  <p class="brand-mark">Construction Calculator</p>
+  <p>© 2026 Alexander Chelpanov. All rights reserved.</p>
+</footer>
+
+</div>
+
+</body>
+</html>
